@@ -25,7 +25,7 @@ Ejemplo: POO
 
 # Conceptos importantes para poo:
 
-**Abstracción:**Es una representación inexacta de la realidad .Es la capacidad del ser humano de crear representaciones de la realidad que omite detalles dependiendo de la complejidad del problema para centrarse en lo que es necesario.
+**Abstracción:** Es una representación inexacta de la realidad .Es la capacidad del ser humano de crear representaciones de la realidad que omite detalles dependiendo de la complejidad del problema para centrarse en lo que es necesario.
 
 **Encapsulación:** Ocultar atributos y comportamientos de los objetos .Las interfaces sirven para que el objeto puede comunicarse con otros objetos y estos puedan acceder solamente a los comportamiento e información que el mismo objeto quiera. Todos los objetos tienen que encapsular la información. 
 
