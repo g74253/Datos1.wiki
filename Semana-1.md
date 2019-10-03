@@ -30,11 +30,17 @@ Ejemplo: POO
 **Encapsulación:** Ocultar atributos y comportamientos de los objetos .Las interfaces sirven para que el objeto puede comunicarse con otros objetos y estos puedan acceder solamente a los comportamiento e información que el mismo objeto quiera. Todos los objetos tienen que encapsular la información. 
 
 **Clases:** Define el resultado (el comportamiento y atributo del objeto.
+
 **Atributo:** Variable (tiene valor).
+
 **Método:** Operaciones que hacen cambios a las variables.
+
 **Instancia:** Crear un objeto usando molde usado antes. 
+
 **Herencia:** Sistema por jerarquías.Es un tipo de relación. Cada familia comparte atributos y comportamientos.Buena forma de reutilizar código.
+
 **Poliformismo:** Tratar diferentes objetos como si fuera el mismo.Está relacionado a la herencia.Permite tratar diferentes objetos como si fueran el mismo.
+
 **Overriding:** Una subclase que modifica métodos heredados de sus padres.
 
 **Paquetes: **Forma de localizar clases relacionadas entre sí.
