@@ -27,7 +27,7 @@ Filas
 int x= nums [2] [3]; 
 nums [2] [3] = 7; 
 
-**Listas Enlazadas **
+**Listas Enlazadas**
 * Estructura de datos donde cada elemento (nodo) es un objeto y no necesariamente adyacente en memoria. 
 *  Estructura de datos dinámica: Numero de nodos no es fijo. o Las listas pueden crecer o disminuir bajo demanda. 
 *  Una aplicación que tiene que gestionar un numero desconocido de objetos necesito usar listas. 
@@ -54,6 +54,7 @@ nums [2] [3] = 7;
 **Stacks(Pilas):** Permite el acceso a solo uno de los elementos: El último que se inserta. Cumple con el principio LIFO (Last Input, First Output), ya que el último elemento que entra es primero que sale. 
 
 **Ejemplos: **
+
 * Procesadores
 * Compiladores
 * Algunos algoritmos 
