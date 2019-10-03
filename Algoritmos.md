@@ -10,7 +10,7 @@
 
 **Analisis de algoritmo:** Método para estimar la resource consumption of an algorithm. Ver cuál algoritmo es mejor para la resolución de un problema específico.
 
-**Factores que afectan el tiempo de ejecución: **
+**Factores que afectan el tiempo de ejecución:**
 * Computer system 
 * Compiler
 * Programming language
