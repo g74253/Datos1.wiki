@@ -1,4 +1,5 @@
 Un tipo de dato abstracto es un set complejo de objetos con un set de operaciones.
+
 **ADT´s:** son abstracciones matemáticas.
 
 **ADT (Abstract Data Type):**
@@ -51,6 +52,7 @@ nums [2] [3] = 7;
 
 
 **Stacks(Pilas):** Permite el acceso a solo uno de los elementos: El último que se inserta. Cumple con el principio LIFO (Last Input, First Output), ya que el último elemento que entra es primero que sale. 
+
 **Ejemplos: **
 * Procesadores
 * Compiladores
@@ -64,6 +66,7 @@ Tienen tres operaciones:
 The only way to traverse the stack is through push and pop operation.
 
 **Queues (colas):** Cumple el principio FIFO (First Input, First Output), el primero que entra es el primero que sale. 
+
 **Ejemplo:** 
 * Colas de impresión
 * Input del teclado 
@@ -73,7 +76,7 @@ Tiene tres operaciones:
 * Dequeue: Remueve un elemento del frente. 
 * Peek: Obtiene el primer elemento sin eliminarlo. 
 
-Nota: Al hacer dequeue es bueno mover todo el array para mantenerlo junto.Otra forma de hacerlo es usando wrapping techniques. 
+**Nota:** Al hacer dequeue es bueno mover todo el array para mantenerlo junto.Otra forma de hacerlo es usando wrapping techniques. 
 
 
 **Priority Queue (colas de prioridad):**
