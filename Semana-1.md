@@ -43,7 +43,7 @@ Ejemplo: POO
 
 **Overriding:** Una subclase que modifica métodos heredados de sus padres.
 
-**Paquetes: **Forma de localizar clases relacionadas entre sí.
+**Paquetes:** Forma de localizar clases relacionadas entre sí.
 
 **Modularidad:** Divide y vencerás.Pack logic in different modules.Este tipo de agrupacion cambia según el lenguaje.
  Ej: En java se llama llama paquete.
