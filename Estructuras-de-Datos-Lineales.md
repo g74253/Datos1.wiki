@@ -1,7 +1,7 @@
 Un tipo de dato abstracto es un set complejo de objetos con un set de operaciones.
 **ADT´s:** son abstracciones matemáticas.
 
-**ADT (Abstract Data Type): **
+**ADT (Abstract Data Type):**
 * Conjunto de objetos con un conjunto de operaciones. 
 * Listas, colas, conjuntos, grafos, pilas. 
 * Por default tiene operaciones como Agregar, Eliminar, ¿Contiene? ¿Existe? 
@@ -20,7 +20,7 @@ int []a = {5,4,2,1} Define el tamaño, el arreglo y lo que van a tener las posic
 * Cambiar el tamaño es caro. 
 * Los datos son almacenados secuencialmente en memoria. 
 
-**Matrices: ** Arreglo bidimensional o Arreglo de arreglos. 
+**Matrices:** Arreglo bidimensional o Arreglo de arreglos. 
 int [] [] nums = new int [5] [4]; Columnas 
 Filas 
 int x= nums [2] [3]; 
@@ -42,7 +42,7 @@ nums [2] [3] = 7;
 **Desventajas: ** Utiliza una doble referencia, por lo tanto hay mayor complejidad al gestionarlas.Consume más memoria. 
 
 
-**Lista Circular. **
+**Lista Circular**
 * El último nodo apunta al primero. 
 * Permite recorrer la lista completa desde cualquier nodo. 
 * Se requiere recorrer toda la lista para eliminar el primer nodo, esto se resuelve teniendo una referencia al último nodo de la lista. 
