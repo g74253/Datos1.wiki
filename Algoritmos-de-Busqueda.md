@@ -3,10 +3,10 @@ Finds a number in a sorted array.
 Compares input element with the middle of the array.If the input element matches, return the index to that element.
 Otherwise, runs the algorithm with the right or left subarray, depending if the input key is greater or less than the middle element. Array must be sorted.
 Dificultad: O(log(n))
+
 `// Java implementation of recursive Binary Search 
 class BinarySearch { 
-    // Returns index of x if it is present in arr[l.. 
-    // r], else return -1 
+
     int binarySearch(int arr[], int l, int r, int x) 
     { 
         if (r >= l) { 
