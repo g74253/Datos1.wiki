@@ -28,7 +28,8 @@
 * Peripheral devices 
 * Any resource in the computer
 
-**Sort Algorithms:** Facilitan la búsqueda.Entre algoritmos de ordenamiento, el que realice menos comparaciones a la hora de ordenar es el más eficiente. 
+# **Sort Algorithms:** 
+Facilitan la búsqueda.Entre algoritmos de ordenamiento, el que realice menos comparaciones a la hora de ordenar es el más eficiente. 
 
 **Selection Sort:** Compara un elemento de la lista con los demás elementos e intercambia los datos hasta estar en el orden deseado. 
 * Se realizan N-1 comparaciones hasta que solo falte 1 comparación. 
