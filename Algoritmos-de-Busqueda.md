@@ -1,8 +1,8 @@
-## Binary Search:
-Finds a number in a sorted array.
-Compares input element with the middle of the array.If the input element matches, return the index to that element.
-Otherwise, runs the algorithm with the right or left subarray, depending if the input key is greater or less than the middle element. Array must be sorted.
-Dificultad: O(log(n))
+# Binary Search:
+Is a search algorithm that finds the position of a number in a sorted array.Compares input element with the middle of the array. If they are not equal, the half in which the input element cannot lie is eliminated and the search continues on the remaining half, again taking the middle element to compare to the input element, and repeating this until the input element matches. If the search ends with the remaining half being empty, the input element is not in the array.
+
+Difficulty: O(log(n))
+
 
 `// Java implementation of recursive Binary Search 
 class BinarySearch { 
@@ -47,13 +47,15 @@ class BinarySearch {
     } 
 }`
 
-## Hashing:
-Produces a hash value to acess data.
+# Hashing:
+Is a data structure that uses Hash function which is used to map a given value with a particular key for faster access of elements. The Hash function produces a hash value to acess data and allows to find and assing an index to a key value.
 Hash value: Is a number generated from a string text.
 
-It is a fast search method. Hash function allows find and ssing an index to a key value. It can map several keys to the same index.Each slot is called a bucket. Transforms keys to indexes.
+### Features:
+* It is a fast search method.
+* It can map several keys to the same index.Each slot is called a bucket. 
+* Transforms keys to indexes.
 
-Collisions are unavoidable. 
-Happens when:
-wrong choice of hash function.
-Two or more items with the same index.
+### Collisions are unavoidable and happens when:
+* Wrong choice of hash function.
+* Two or more items with the same index.
