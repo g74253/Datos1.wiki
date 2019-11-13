@@ -99,7 +99,7 @@ Adelson-Velskii and Landis.
         * Rotación simple izquierda (x/y)
         * Rotación simple derecha (x/z)
 
-*Rotación Zig-Zig
+* Rotación Zig-Zig
     * X es hijo izquierdo de Y, Y es hijo izquierdo de Z:
         * Rotación doble derecha.
     * X es hijo derecho de Y, Y es hijo derecho de Z:
